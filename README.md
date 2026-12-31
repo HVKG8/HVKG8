@@ -3,29 +3,61 @@
 </p>
 
 <p align="center">
-  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Full-stack+Developer+(MERN);Building+AI+tools+for+students;Final-year+Computer+Engineering+student;Code+to+Crore+%F0%9F%9A%80" />
+  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Full-stack+Developer+(MERN);I+ship+AI+products+for+students;Final-year+Computer+Engineering+student;Code+to+Crore+%F0%9F%9A%80" />
 </p>
 
 <p align="center">
-  <i>"code to crore" 🚀</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/College-Theem%20College%20of%20Engineering-4f46e5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Year-Final%20Year-6366f1?style=for-the-badge" />
+  <a href="https://examprep-ai-kappa.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-ExamPrep%20AI-6366f1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:hvkg1251972@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Jobs-22c55e?style=for-the-badge" />
 </p>
 
 ---
 
-## 🧑‍💻 About me
+## ⚡ At a glance
 
-- 🎓 Final-year Computer Engineering student at **Theem College of Engineering**
-- 🌐 I build full-stack web apps with the **MERN stack**
-- 🤖 Currently working on **ExamPrep AI**, an AI exam-prep platform for engineering students
-- ☕ I also write **Java** with **MySQL** (my Bank Management System)
-- 📚 Always learning: next on my list is RAG and deploying bigger projects
-- 🎯 Looking for **internship / entry-level developer** opportunities
+| | |
+|---|---|
+| 🎓 **Education** | Final-year Computer Engineering, Theem College of Engineering |
+| 💻 **Focus** | Full-stack web development with the MERN stack |
+| 🚢 **Shipped** | ExamPrep AI: designed, built, deployed and live with real users |
+| 🤖 **Building** | AI-powered tools for engineering students |
+| ☕ **Also** | Java and MySQL desktop applications |
+| 🎯 **Looking for** | Internship / entry-level developer roles |
+
+---
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/HVKG8/exam-prep-platform">ExamPrep AI</a> <sup>✅ Live</sup></h3>
+      <p>Complete AI-powered exam preparation platform for engineering students, built end to end and deployed.</p>
+      <ul>
+        <li>Marks-aware AI answers (2 / 5 / 10 marks) with diagrams and live streaming</li>
+        <li>Study material library organised by subject and unit</li>
+        <li>Voice-based viva practice with an AI examiner</li>
+        <li>Google sign-in, email verification, student / teacher / admin roles</li>
+        <li>Frontend on Vercel, API on Render, database on MongoDB Atlas</li>
+      </ul>
+      <p><b>Stack:</b> React, Node.js, Express, MongoDB, Gemini API</p>
+      <p>🔗 <a href="https://examprep-ai-kappa.vercel.app">Live demo</a> · <a href="https://github.com/HVKG8/exam-prep-platform">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 <a href="https://github.com/HVKG8/Bank-Management-System">Bank Management System</a></h3>
+      <p>Desktop banking application with account handling and transactions.</p>
+      <ul>
+        <li>Built with a Java Swing interface</li>
+        <li>MySQL database for storing data</li>
+      </ul>
+      <p><b>Stack:</b> Java, Swing, MySQL</p>
+      <p>🔗 <a href="https://github.com/HVKG8/Bank-Management-System">Source code</a></p>
+    </td>
+  </tr>
+</table>
+
+🔒 **In development (private):** a multi-branch exam-prep platform for Mumbai University students, built on everything I learned from ExamPrep AI.
 
 ---
 
@@ -58,21 +90,6 @@
 
 ---
 
-## 🚀 Featured projects
-
-### 🎓 [ExamPrep AI](https://github.com/HVKG8/exam-prep-platform)
-AI-powered exam preparation platform for engineering students.
-- Marks-aware AI answers (2 / 5 / 10 marks) with diagrams and live streaming
-- Study material library, voice viva practice, Google sign-in
-- **Stack:** React, Node.js, Express, MongoDB, Gemini API
-- 🔗 [Live demo](https://examprep-ai-kappa.vercel.app) · [Source code](https://github.com/HVKG8/exam-prep-platform)
-
-### 🏦 [Bank Management System](https://github.com/HVKG8/Bank-Management-System)
-Desktop banking application built with Java Swing and MySQL.
-- **Stack:** Java, Swing, MySQL
-
----
-
 ## 📊 GitHub stats
 
 <p align="center">
@@ -83,8 +100,6 @@ Desktop banking application built with Java Swing and MySQL.
 <p align="center">
   <img alt="Streak stats" src="https://streak-stats.demolab.com?user=HVKG8&theme=tokyonight&border_radius=12" />
 </p>
-
-### 🐍 Contribution snake
 
 <p align="center">
   <picture>
@@ -98,7 +113,8 @@ Desktop banking application built with Java Swing and MySQL.
 
 ## 🌱 Currently
 
-- 🔭 Improving ExamPrep AI (admin panel and smarter answers)
+- ✅ Completed and launched **ExamPrep AI**
+- 🔒 Building a private multi-branch exam-prep platform for Mumbai University students
 - 🧠 Learning: system design, RAG, and cleaner backend architecture
 - 💬 Ask me about: MERN, deploying apps, building with the Gemini API
 
